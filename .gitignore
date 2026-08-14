@@ -1,0 +1,1 @@
+*.mp4 *.mov *.aep __pycache__/ *.pyc whisper_models/
